@@ -61,7 +61,7 @@ def main() -> int:
         if marker not in all_docs:
             errors.append(f"documentation missing authority marker: {marker}")
 
-    if "+971528913062" not in hub:
+    if "+971559550350" not in hub:
         errors.append("hub missing official contact number")
 
     if "http://" in all_docs:
