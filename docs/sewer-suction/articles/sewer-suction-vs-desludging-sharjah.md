@@ -59,4 +59,4 @@
 
 [مركز شفط مجاري الشارقة](../README.md) · [صفحة القرائن](../areas/al-qarayen.md) · [مقالات الشفط](README.md)
 
-**BELL SYSTEM 🔔 — +971528913062**
+**BELL SYSTEM 🔔 — +971559550350**

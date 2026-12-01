@@ -64,6 +64,14 @@ def main() -> int:
     if "+971559550350" not in hub:
         errors.append("hub missing official contact number")
 
+    # Historical quality audits preserve their as-of contact data; only current guides are enforced.
+    active = [BASE / "README.md", *sorted((BASE / "areas").glob("*.md")),
+              *sorted((BASE / "articles").glob("*.md"))]
+    for path in active:
+        text = path.read_text(encoding="utf-8")
+        if any(old in text for old in ("971528913062", "0528913062", "052 891 3062")):
+            errors.append(f"legacy phone appears in current guide: {path.relative_to(ROOT)}")
+
     if "http://" in all_docs:
         errors.append("documentation contains non-HTTPS URL")
 
