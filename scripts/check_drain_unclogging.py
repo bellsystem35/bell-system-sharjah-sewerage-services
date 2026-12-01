@@ -52,6 +52,13 @@ def main() -> int:
     if "+971559550350" not in hub:
         errors.append("hub missing official contact number")
 
+    for path in REQUIRED:
+        if "WORDPRESS-QUALITY-AUDIT" in path.name:
+            continue  # preserve historical observations
+        text = path.read_text(encoding="utf-8")
+        if any(old in text for old in ("971528913062", "0528913062", "052 891 3062")):
+            errors.append(f"legacy phone appears in current guide: {path.relative_to(ROOT)}")
+
     if "http://" in all_docs:
         errors.append("documentation contains non-HTTPS web URL")
 

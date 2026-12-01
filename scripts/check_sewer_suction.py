@@ -114,6 +114,10 @@ def main() -> int:
         if not file.is_file():
             continue
         checked += 1
+        if file.name != "WORDPRESS-QUALITY-AUDIT-2026-10-06.md":
+            content = file.read_text(encoding="utf-8")
+            if any(old in content for old in ("971528913062", "0528913062", "052 891 3062")):
+                issue(file, "legacy phone in current documentation")
         links, images = analyze_file(file)
         total_links += links
         if (file.parent == BASE / "areas" and file.name != "README.md") or (
