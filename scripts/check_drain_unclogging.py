@@ -49,7 +49,7 @@ def main() -> int:
         if area not in hub:
             errors.append(f"hub missing area: {area}")
 
-    if "+971528913062" not in hub:
+    if "+971559550350" not in hub:
         errors.append("hub missing official contact number")
 
     if "http://" in all_docs:
