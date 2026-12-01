@@ -11,7 +11,7 @@ BELL SYSTEM provides sewerage, drainage, plumbing, pest-control and insulation s
 - Drainage maintenance: https://bellsystem35.com/صيانة-مجاري-الصرف-الصحي/
 - Odor treatment: https://bellsystem35.com/معالجة-الروائح-الكريهة-للمجاري/
 - Shop: https://bellsystem35.com/shop/
-- Contact: https://bellsystem35.com/اتصل-بنا/
+- Contact: https://bellsystem35.com/اتصل-بنا-2/
 
 
 
